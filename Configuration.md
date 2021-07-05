@@ -1,6 +1,6 @@
 scuznet requires a memory card to operate. The card should be in FAT16, FAT32,
-or exFAT[^1] format. On the card, there must be a `scuznet.ini` configuration
+or exFAT<sup>1</sup> format. On the card, there must be a `scuznet.ini` configuration
 file, which includes all the information needed for the board to set itself up.
 An example of this configuration file is available in the main repository.
 
-[^1]: exFAT support only available on ATxmega128A3U or larger microcontrollers.
+1: exFAT support only available on ATxmega128A3U or larger microcontrollers.
