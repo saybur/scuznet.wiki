@@ -23,7 +23,7 @@ lines are needed. This could be done with jumper wires, but it would likely be
 easier to construct a specially-made DB25 male jack to allow easy re-use. The
 following connections should be made.
 
-![Wiring for the test device.](https://raw.githubusercontent.com/saybur/scuznet/master/testing/dongle.svg)
+![Wiring for the test device.](https://raw.githubusercontent.com/saybur/scuznet/master/misc/dongle.svg)
 
 ## Error Reports
 
