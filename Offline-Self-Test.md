@@ -1,5 +1,3 @@
-# Offline Self-Test Routine
-
 _Important note: this applies only to the pending changes in the 'netdev'_
 _branch. If using the base 'master' branch, see README.md in the 'testing'_
 _subdirectory for information. This notice will be removed when 'netdev' is_
