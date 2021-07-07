@@ -21,7 +21,7 @@ For the `FatFs` items above, the number of short flashes is the underlying
 | ID  | FatFs Code      | Issue                                              |
 | --- | --------------- | -------------------------------------------------- |
 | 1   | FR_DISK_ERR     | A low-level problem with the memory card.          |
-| 5   | FR_NOT_READY    | The memory card was not ready for the operation.   |
+| 3   | FR_NOT_READY    | The memory card was not ready for the operation.   |
 | 5   | FR_NO_FILE      | The specified file does not exist.                 |
 | 6   | FR_INVALID_NAME | The specified file name was invalid.               |
 | 7   | FR_DENIED       | Insufficient space for 'size=X' command.           |
